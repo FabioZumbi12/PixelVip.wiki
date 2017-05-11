@@ -4,7 +4,7 @@ _Pagseguro is a popular payment gateway on Brazil. For this reason, this tutoria
 
 ***
 
-**Agora seus players podem usar o "Transaction ID" do pagseguro para ativar seus VIPs ou items.**
+**Agora seus players podem usar o "Transaction ID" do pagseguro para ativar seus VIPs ou items.**  
 Basta apenas os players usarem o mesmo comando que usavam pra ativar usando a key: `/usarkey <transaction id>`
 
 ***
