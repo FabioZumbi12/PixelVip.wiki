@@ -90,3 +90,5 @@ Description: _To add a vip for player without key and without send activation it
 >Command: **/pixelvip reload**  
 Permission: **pixelvip.cmd.pixelvip**  
 Description: _To reload the configuration from file;_  
+
+***
