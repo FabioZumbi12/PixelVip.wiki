@@ -41,19 +41,22 @@ Nesse exemplo temos os ids 1, 2 e 3.
 
 ***
 Na sua loja, vc deve adicionar o seguinte na descrição do seu produto:  
+
 ![](http://image.prntscr.com/image/baced5477fda441fbfedb91c7d9dca4c.jpeg)  
+
 
 Neste exemplo, adicionei `id:1` na descrição de um produto usando a loja virtual WooCommerce do WordPress, mas é só colocar isso no campo "Descrição" ou "Description" do seu produto na sua loja.  
 
-Feito isso, quando o pagamento do pedido que tem este produto incluso, vai rodar o comando da configurações em que esta o id `1`, que nosso exemplo vai rodar o comando `darvip {p} Vip1 15`.  
+Feito isso, quando o pagamento do pedido que tem este produto incluso for processado como pago, vai rodar o comando das configurações em que esta o id `1`, que nosso exemplo vai rodar o comando `darvip {p} Vip1 15`.  
 
 
 ***
 
-## Para tudo funcionar vc precisa baixar e configurar seu Token e Email no .jar da API do pagseguro também.  
+## Download da API do PagSeguro
+Para tudo funcionar vc precisa baixar e configurar seu Token e Email no .jar da API do pagseguro também.  
 Vc ode baixar ele deste link: [PagSeguro-2.2.0.jar](https://github.com/FabioZumbi12/PixelVip/blob/master/PixelVip-Spigot/libs/PagSeguro-2.2.0.jar?raw=true)  
 
-Após o download:
+Após o download:  
 * Abra esse arquivo com o WinRar;
 * Encontre o arquivo `pagseguro-config.properties` e abra em um editor de texto;
 * Coloque seu email, token e o token do sandbox caso queira testar. O `environment` deve etsar em `production`;
