@@ -1,4 +1,4 @@
-# PagSeguro API usage
+# PagSeguro API usage (Not available on Sponge)
 
 _Pagseguro is a popular payment gateway on Brazil. For this reason, this tutorial will be in portuguese._
 
