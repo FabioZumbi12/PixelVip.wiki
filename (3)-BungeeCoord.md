@@ -1,4 +1,4 @@
-# BungeeCoord plugin
+# BungeeCoord plugin (Not available on Sponge)
 PixelVip is ready(beta) to work in bungeecoord, to sync all Vip plans between all your Bungee servers.  
 
 ## How to install:
