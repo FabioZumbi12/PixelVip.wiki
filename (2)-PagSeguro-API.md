@@ -47,7 +47,7 @@ Na sua loja, vc deve adicionar o seguinte na descrição do seu produto:
 
 Neste exemplo, adicionei `id:1` na descrição de um produto usando a loja virtual WooCommerce do WordPress, mas é só colocar isso no campo "Descrição" ou "Description" do seu produto na sua loja.  
 
-Feito isso, quando o pagamento do pedido que tem este produto incluso for processado como pago, vai rodar o comando das configurações em que esta o id `1`, que nosso exemplo vai rodar o comando `darvip {p} Vip1 15`.  
+Feito isso, quando o player usar o comando `/usarkey <transaction id>` e o pagamento do pedido que tem este produto incluso estiver com status de pago, vai rodar o comando das configurações em que esta o id `1`, que nosso exemplo vai rodar o comando `darvip {p} Vip1 15`.  
 
 
 ***
