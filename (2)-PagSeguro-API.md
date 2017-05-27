@@ -55,7 +55,7 @@ Feito isso, quando o player usar o comando `/usarkey <transaction id>` e o pagam
 
 ## Download da API do PagSeguro
 Para tudo funcionar vc precisa baixar e configurar seu Token e Email no .jar da API do pagseguro também.  
-Vc ode baixar ele deste link: [PagSeguro-2.2.0.jar](https://github.com/FabioZumbi12/PixelVip/blob/master/PixelVip-Spigot/libs/PagSeguro-2.2.1.jar?raw=true)  
+Vc ode baixar ele deste link: [PagSeguro-2.2.1.jar](https://github.com/FabioZumbi12/PixelVip/blob/master/PixelVip-Spigot/libs/PagSeguro-2.2.1.jar?raw=true)  
 
 Após o download:  
 * Abra esse arquivo com o WinRar;
