@@ -5,3 +5,6 @@
 [![bukkit](https://media-elerium.cursecdn.com/attachments/123/821/bukkit.png)](https://dev.bukkit.org/projects/pixelvip)
 [![spigot](https://media-elerium.cursecdn.com/attachments/123/817/spigot.png)](https://www.spigotmc.org/resources/pixelvip.30438/)  
 Sponge: https://ore.spongepowered.org/FabioZumbi12/PixelVip
+
+### PlaceholderAPI suppot! 
+Check the placeholders here: https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/#pixelvip
