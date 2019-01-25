@@ -21,7 +21,7 @@ Description: _If the player is vip, use to see the days left to end your vip;_
 
 >Command: **/setactive [group] {player}**  
 Aliases: **/changevip, /trocarvip**  
-Permission: **pixelvip.cmd.player (pixelvip.setactive for use with {player})**  
+Permission: **pixelvip.cmd.player (pixelvip.cmd.setactive for use with {player})**  
 Description: _To change to other vip, if the player has activated more than one key;_  
 
 ***
