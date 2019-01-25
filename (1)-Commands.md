@@ -89,9 +89,16 @@ Description: _To add a vip for player without key and without send activation it
 
 ***
 
+>Command: **/sendkey [player] [key|vip group] [days] {uses}**  
+Permission: **pixelvip.cmd.sendkey**  
+Aliases: **/enviarkey**  
+Description: _To generate a key and send to a player, or send a previous generated key;_  
+
+***
+
 >Command: **/givepackage [player] [id]**  
 Aliases: **/gpkg, /gpackage, /givep**  
-Permission: **pixelvip.cmd.givepackage **  
+Permission: **pixelvip.cmd.givepackage**  
 Description: _To give a package of commands and variants (if setup) to player. Commonly used by console for self activations;_  
 
 ***
