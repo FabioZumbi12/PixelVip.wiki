@@ -4,12 +4,11 @@
 
 _The permission pixelvip.cmd.player is given by default for players, and other perms only for OPs._  
 
-## Player commands:
->Command: **/usekey [key]**  
+# Player commands:
+>Command: **/usekey [key|transaction ID]**  
 Aliases: **/usarkey**  
 Permission: **pixelvip.cmd.player**  
-Description: _To use a generated key to activate a vip;_  
-![](http://image.prntscr.com/image/0e1c17f4239f436a8bb81f896758c7da.jpeg)  
+Description: _To use a generated key to activate a vip or use the payment/order id to self activation;_  
 
 ***
 
@@ -17,7 +16,6 @@ Description: _To use a generated key to activate a vip;_
 Aliases: **/tempovip**  
 Permission: **pixelvip.cmd.player**  
 Description: _If the player is vip, use to see the days left to end your vip;_  
-![](http://image.prntscr.com/image/dc60f32149de44d284cd40d5fe0f5318.jpeg)  
 
 ***
 
@@ -25,14 +23,22 @@ Description: _If the player is vip, use to see the days left to end your vip;_
 Aliases: **/changevip, /trocarvip**  
 Permission: **pixelvip.cmd.player (pixelvip.setactive for use with {player})**  
 Description: _To change to other vip, if the player has activated more than one key;_  
-![](http://image.prntscr.com/image/fbc774e8d9ff450188ef9bb2eaa46450.jpeg)  
 
-## Admin commands:
+***
+
+>Command: **/getvariant [id]**  
+Aliases: **/getvar, /getv**  
+Description: _Allow the player to get available variants from a previous key activation;_  
+Permission: **pixelvip.cmd.player**  
+
+
+***
+
+# Admin commands:
 >Command: **/newkey [group] [days] {uses}**  
 Aliases: **/gerarkey**  
 Permission: **pixelvip.cmd.newkey**  
 Description: _To generate a new key based on configuration lentgh and existing Vip groups, and optional amount of uses of same key;_  
-![](http://image.prntscr.com/image/35870a9f31c84ab6a05635396ce0a6fc.jpeg)  
 
 ***
 
@@ -40,7 +46,6 @@ Description: _To generate a new key based on configuration lentgh and existing V
 Aliases: **/newikey, /gerarikey**  
 Permission: **pixelvip.cmd.newitemkey **  
 Description: _To generate a new ITEM key to give itens based on commands on use the key;_  
-![](http://image.prntscr.com/image/35870a9f31c84ab6a05635396ce0a6fc.jpeg)  
 
 ***
 
@@ -48,7 +53,6 @@ Description: _To generate a new ITEM key to give itens based on commands on use 
 Aliases: **/addikey**  
 Permission: **pixelvip.cmd.additemkey **  
 Description: _To add items(commands) to existing VIPs keys and ITEM keys;_  
-![](http://image.prntscr.com/image/d2e0210d255c4cbdb23453c2e2d0da62.jpeg)  
 
 ***
 
@@ -56,14 +60,12 @@ Description: _To add items(commands) to existing VIPs keys and ITEM keys;_
 Aliases: **none**  
 Permission: **pixelvip.cmd.delkey**  
 Description: _To remove any type of generated key;_  
-![](http://image.prntscr.com/image/6d0e29c7585143d0924967929bb4635c.jpeg)  
 
 ***
 
 >Command: **/listkeys**  
 Permission: **pixelvip.cmd.listkeys**  
 Description: _To list all available Keys;_  
-![](http://image.prntscr.com/image/7e0eaac175b74e13aa0411912f00a02a.jpeg)  
 
 ***
 
@@ -84,6 +86,20 @@ Description: _To add a vip for player without key, giving the itens on activatio
 >Command: **/setvip [player] [group] [days]**  
 Permission: **pixelvip.cmd.setvip**  
 Description: _To add a vip for player without key and without send activation itens. This command is like a silent activation. If used in an existing vip plan, the days will be added;_  
+
+***
+
+>Command: **/givepackage [player] [id]**  
+Aliases: **/gpkg, /gpackage, /givep**  
+Permission: **pixelvip.cmd.givepackage **  
+Description: _To give a package of commands and variants (if setup) to player. Commonly used by console for self activations;_  
+
+***
+
+>Command: **/listpackages**  
+Aliases: **/listp**  
+Permission: **pixelvip.cmd.listpackage**  
+Description: _To list all available packages and if has variants;_  
 
 ***
 
