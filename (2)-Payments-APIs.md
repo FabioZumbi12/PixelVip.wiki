@@ -10,7 +10,7 @@ Need to have **#<id>** and this can be in any position of item name like:
 * **Vip4 King 30 days #910**
 * **Vip4 #910 King 30 days**
 
-Pixelvip will get the **910** on activation.
+Pixelvip will get the id **910** on activation.
 
 # Payments Configuiration:
 
