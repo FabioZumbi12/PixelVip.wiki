@@ -23,6 +23,6 @@ Get your credentials here: [https://www.mercadopago.com/mlb/account/credentials]
 1. Generate a new API credentials and get the "**API Username**", "**API Password**" and "**Signature**" (click on "**Show**" to show all)
 
 ## PagSeguro (Brazil):
-1. Acesse a sua conta e siga os menus "**Venda Online > Configurações > Integrações**"
+1. Acesse a sua conta e siga os menus "**Venda Online > Configurações > Integrações**" or this url: [https://pagseguro.uol.com.br/preferencias/integracoes.jhtml](https://pagseguro.uol.com.br/preferencias/integracoes.jhtml)
 1. Em "**Utilização das API's**" clique na primeira opção "**Gerar Token**"
 1. Use o toquem gerado, ou se já gerou antes, envie por e-mail.
