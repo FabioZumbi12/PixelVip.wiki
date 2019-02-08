@@ -110,6 +110,20 @@ Description: _To list all available packages and if has variants;_
 
 ***
 
+>Command: **/addpackage [id] [hand|command] {command1, command2}**  
+Aliases: **/addp**  
+Permission: **pixelvip.cmd.addpackage**  
+Description: _To add a package from your item hand or a command with {p} as placeholder;_  
+
+***
+
+>Command: **/delpackage [id]**  
+Aliases: **/delp**  
+Permission: **pixelvip.cmd.delpackage**  
+Description: _To remove a package;_  
+
+***
+
 >Command: **/pixelvip reload**  
 Permission: **pixelvip.cmd.pixelvip**  
 Description: _To reload the configuration from file;_  
