@@ -26,7 +26,7 @@ Description: _To change to other vip, if the player has activated more than one 
 
 ***
 
->Command: **/getvariant [id]**  
+>Command: **/getvariant [id] [var name]**  
 Aliases: **/getvar, /getv**  
 Description: _Allow the player to get available variants from a previous key activation;_  
 Permission: **pixelvip.cmd.player**  
