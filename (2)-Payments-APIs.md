@@ -2,10 +2,10 @@ Pixelvip allow your players to use the transaction ID as key to self activation.
 
 # Setup your products:
 
-Pixelvip uses the name/title of the item to get the "**id**" to use on activation.
+Pixelvip uses the REF or product ID number to use on activation. If the REF or id is empty, will use name/title of the item to get the "**id**".  
 
 The id need to be like this: **#910 Vip4 King 30 days**  
-Need to have **#<id>** and this can be in any position of item name like:
+If the id is on product name, need to have **#<id>** and this can be in any position of item name like:
 * **#910 Vip4 King 30 days**
 * **Vip4 King 30 days #910**
 * **Vip4 #910 King 30 days**
