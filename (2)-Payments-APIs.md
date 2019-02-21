@@ -15,7 +15,10 @@ Pixelvip will get the id **910** on activation.
 # Payments Configuiration:
 
 ## MercadoPago:
-Get your credentials here: [https://www.mercadopago.com/mlb/account/credentials](https://www.mercadopago.com/mlb/account/credentials)
+Get your credentials here: [https://www.mercadopago.com/mlb/account/credentials](https://www.mercadopago.com/mlb/account/credentials)  
+
+Your clients will find the code to activation on email in this position:
+![](https://image.prntscr.com/image/28huTN2lSBu9njQESNQU3Q.png)
 
 ## PayPal:
 1. Go to this page: [https://www.paypal.com/businessmanage/credentials/apiAccess](https://www.paypal.com/businessmanage/credentials/apiAccess)
