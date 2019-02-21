@@ -20,7 +20,10 @@ Get your credentials here: [https://www.mercadopago.com/mlb/account/credentials]
 ## PayPal:
 1. Go to this page: [https://www.paypal.com/businessmanage/credentials/apiAccess](https://www.paypal.com/businessmanage/credentials/apiAccess)
 1. Go to botton of page and click on "**Manage API Credentials**"
-1. Generate a new API credentials and get the "**API Username**", "**API Password**" and "**Signature**" (click on "**Show**" to show all)
+1. Generate a new API credentials and get the "**API Username**", "**API Password**" and "**Signature**" (click on "**Show**" to show all)  
+
+Your clients will find the code to activation on email in this position:
+![](https://image.prntscr.com/image/krYHDpNtSBeGYIKTSs61mg.png)
 
 ## PagSeguro (Brazil):
 1. Acesse a sua conta e siga os menus "**Venda Online > Configurações > Integrações**" (ou por esta url: [https://pagseguro.uol.com.br/preferencias/integracoes.jhtml](https://pagseguro.uol.com.br/preferencias/integracoes.jhtml))
