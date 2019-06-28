@@ -6,7 +6,7 @@ Pixelvip uses the REF or product ID number to use on activation. If the REF or i
 
 The id need to be like this: **#910 Vip4 King 30 days**  
 If the id is on product name, need to have **#<id>** and this can be in any position of item name like:
-* **#910 Vip4 King 30 days**
+* **910 Vip4 King 30 days**
 * **Vip4 King 30 days #910**
 * **Vip4 #910 King 30 days**
 
