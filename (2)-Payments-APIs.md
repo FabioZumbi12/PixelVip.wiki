@@ -1,4 +1,6 @@
-Pixelvip allow your players to use the transaction ID as key to self activation.
+**Pixelvip allow your players to use the transaction ID as key to self activation.**  
+  
+Download the necessary API jars from this URL: [https://github.com/FabioZumbi12/PixelVip/tree/master/apis](https://github.com/FabioZumbi12/PixelVip/tree/master/apis)  
 
 # Setup your products:
 
