@@ -81,7 +81,7 @@ apis:
     3: 'eco give {p} 10000'
 ```
 
-In the configuration path ´commandIds´ its where you setup the id commands reference to the product description.
+In the configuration path `commandIds` its where you setup the id commands reference to the product description.
 
 # Payments Configuration:
 
