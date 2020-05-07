@@ -14,7 +14,76 @@ If the id is on product name, need to be on first or need to have **#<id>** and 
 
 Pixelvip will get the id **910** on activation.
 
-# Payments Configuiration:
+
+The **id** configuration its on file `apis.yml`:
+
+```yml
+# =============== PixelVip Payment APIs Options ================
+# The configuration is commented! If you need more help or have issues, use our github:
+# https://github.com/FabioZumbi12/PixelVip/wiki/(2)-Payments-APIs
+# 
+# Pixelvip by FabioZumbi12
+
+apis:
+  # Set this to true until you is testing the APIs.
+  # In test, we will not save the transaction codes.
+  # DONT FORGET TO SET THIS TO FALSE WHEN DONE YOUR TESTS!!
+  in-test: false
+  # Wiki: https://github.com/FabioZumbi12/PixelVip/wiki/(2)-Payments-APIs#pagseguro-brazil
+  pagseguro:
+    use: false
+    email: 'your@email.com'
+    token: 'yourtoken'
+    ignoreOldest: '11/05/2017'
+    debug: false
+    sandbox: false
+    # Define se a identificação do produto vai ser pelo ID ou pela descrição.
+    # As opções são: "ID" ou "DESCRICAO"
+    # ID: Iremos verificar o REF, SKU ou ID do produto
+    # DESCRICAO: Iremos verificar se na descrição do produto, a primeira palavra é o id, ou se o id esta no meio da descrição iniciado com #
+    # Exemplo com código de pacote do PixelVip 999: 
+    #  - "999 - Vip4 Elite"
+    #  - "Vip4 Elite #999"
+    product-id-location: 'ID'
+  # Wiki: https://github.com/FabioZumbi12/PixelVip/wiki/(2)-Payments-APIs#mercadopago
+  mercadopago:
+    use: false
+    sandbox: false
+    access-token: 'ACCESS-TOKEN'
+    ignoreOldest: '11/04/2019 05:38:00'
+    # Define se a identificação do produto vai ser pelo ID ou pela descrição.
+    # As opções são: "ID" ou "DESCRICAO"
+    # ID: Iremos verificar o REF, SKU ou ID do produto
+    # DESCRICAO: Iremos verificar se na descrição do produto, a primeira palavra é o id, ou se o id esta no meio da descrição iniciado com #
+    # Exemplo com código de pacote do PixelVip 999: 
+    #  - "999 - Vip4 Elite"
+    #  - "Vip4 Elite #999"
+    product-id-location: 'ID'
+  # Wiki: https://github.com/FabioZumbi12/PixelVip/wiki/(2)-Payments-APIs#paypal
+  paypal:
+    use: false
+    sandbox: false
+    username: 'username'
+    password: 'password'
+    signature: 'signature'
+    ignoreOldest: '11/04/2019 05:38:00'
+    # Define se a identificação do produto vai ser pelo ID ou pela descrição.
+    # As opções são: "ID" ou "DESCRICAO"
+    # ID: Iremos verificar o REF, SKU ou ID do produto
+    # DESCRICAO: Iremos verificar se na descrição do produto, a primeira palavra é o id, ou se o id esta no meio da descrição iniciado com #
+    # Exemplo com código de pacote do PixelVip 999: 
+    #  - "999 - Vip4 Elite"
+    #  - "Vip4 Elite #999"
+    product-id-location: 'ID'
+  commandIds:
+    1: 'darvip {p} Vip1 15'
+    2: 'silk give {p} iron_golem 2'
+    3: 'eco give {p} 10000'
+```
+
+In the configuration path ´commandIds´ its where you setup the id commands reference to the product description.
+
+# Payments Configuration:
 
 ## MercadoPago:
 Get your credentials here: [https://www.mercadopago.com/mlb/account/credentials](https://www.mercadopago.com/mlb/account/credentials)  
