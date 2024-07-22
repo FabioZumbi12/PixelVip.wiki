@@ -14,3 +14,46 @@ If you dont want to read all that tutorial, here's a resume:
 In your Wordpress admin panel, go to menu:  
 `WooCommcerce` -> `Settings` -> tab `Advanced` -> choose `API REST` -> button `Add Key` -> give a description -> set your user (nothing change) -> permission `Read`
 ![image](https://github.com/user-attachments/assets/88a2a3bd-63ea-4c23-ae33-6e9a1d818e04)
+
+Don't leave this page until you copy the `Consumer Key` and `Consumer Secret`, because this values will be hidden on exit this page.
+You are done on WooCommerce configurations.
+
+### Setup Pixelvip
+On Pixelvip side, opne the file `paymentApis.yml`, locate the `Consumer Key` and `Consumer Secret` options and paste the vaules.
+The option `shopurl` is your E-Commcer adress. Pay attentio where in some cases the E-Shop in ins a subfolder in your site, like `www.mysite.com/myshop/` and not on root. You need to put the **Shop** and not only the root site, if not on root.
+
+Here's the config example. Its all commented to help setup!
+```yaml
+# =============== PixelVip E-Commerce Options ================
+# The configuration is commented! If you need more help or have issues, use our github:
+# https://github.com/FabioZumbi12/PixelVip/wiki
+# 
+# Pixelvip by FabioZumbi12
+
+apis:
+  # Set this to true until you is testing the APIs.
+  # In test, we will not save the transaction codes.
+  # DONT FORGET TO SET THIS TO FALSE WHEN DONE YOUR TESTS!!
+  in-test: false
+  # The list of your product or variable IDs like is in your E-Commerce (not the order id).
+  # Always set the quantity to 1, as the amount bought in your E-Commerce will be multiplied by this command,
+  # except for vip days, where you can sell packages of 15 or more days, then you can set 15 on command.
+  commandIds:
+    1: 'darvip {p} Vip1 15'
+    1659: 'silk give {p} iron_golem 2'
+    227: 'eco give {p} 10000'
+  # How to generate WooCommerce consumer Key and Secret: https://woolentor.com/doc/how-to-find-woocommerce-consumer-key/
+  woocommerce:
+    use: true
+    # Your WooCommerce site url (e.g. http://woocommerce.com).
+    # Pay attention for your shop url, if your shop is located on www.mysite.com/myshop/ or on root.
+    shopurl: 'https://www.mysite.com'
+    # WooCommerce consumer key
+    consumerkey: 'ck_124...'
+    # WooCommerce consumer secret
+    consumersecret: 'cs_dcc...'
+    # Ignore orders oldest than this date
+    ignoreOldest: '23/12/2023 00:36:27'
+    # Status name for completed orders
+    ordercompleted: 'completed'
+```
