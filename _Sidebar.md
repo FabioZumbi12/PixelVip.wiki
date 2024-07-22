@@ -8,3 +8,5 @@
 * [Install](https://github.com/FabioZumbi12/PixelVip/wiki/(2)-BungeeCoord#bungeecoord-plugin-not-available-on-sponge)
 * [How Sync Works](https://github.com/FabioZumbi12/PixelVip/wiki/(2)-BungeeCoord#how-this-sync-works)
 * [Notes](https://github.com/FabioZumbi12/PixelVip/wiki/(2)-BungeeCoord#notes-about-bungeecoord)
+## [E-Commerce Integration](https://github.com/FabioZumbi12/PixelVip/wiki/E%E2%80%90Commerce-Integration)
+* [WooCommerce](https://github.com/FabioZumbi12/PixelVip/wiki/E%E2%80%90Commerce-Integration#woocommerce)
