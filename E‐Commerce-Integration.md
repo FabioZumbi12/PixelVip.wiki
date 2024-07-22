@@ -1,9 +1,9 @@
-Pixelvip integrates to E-Commerces, and no more directly to payment methods and empoyees.
+Pixelvip integrates to E-Commerces, and no more directly to payment methods and employees.
 
 ## WooCommerce
-WooCommerce is a famous WordPress E-Commerce platform alowing us to create beautiful and complex E-Shops for free!
+WooCommerce is a famous WordPress E-Commerce platform allowing us to create beautiful and complex E-Shops for free!
 
-Pixelvip integrates directly into your WooCommerce instance from you own site or from a shares Wordpress instalation. It comunicated via Get/Posts and its is simple to use and setup.
+Pixelvip integrates directly into your WooCommerce instance from your own site or from a shared Wordpress installation. It comunicates via Get/Post and its simple to use and setup.
 
 ## Setup WooCommerce
 Follow these instructions in your WooCommerce instance to get the `Consumer Key` and `Consumer Secret`:  
@@ -11,7 +11,7 @@ https://woolentor.com/doc/how-to-find-woocommerce-consumer-key/
 
 If you dont want to read all that tutorial, here's a resume:
 
-In your Wordpress admin panel, go to menu:  
+In your Wordpress admin panel, go to:  
 `WooCommcerce` -> `Settings` -> tab `Advanced` -> choose `API REST` -> button `Add Key` -> give a description -> set your user (nothing change) -> permission `Read`
 ![image](https://github.com/user-attachments/assets/88a2a3bd-63ea-4c23-ae33-6e9a1d818e04)
 
@@ -19,8 +19,8 @@ Don't leave this page until you copy the `Consumer Key` and `Consumer Secret`, b
 You are done on WooCommerce configurations.
 
 ## Setup Pixelvip
-On Pixelvip side, opne the file `paymentApis.yml`, locate the `Consumer Key` and `Consumer Secret` options and paste the vaules.
-The option `shopurl` is your E-Commcer adress. Pay attentio where in some cases the E-Shop in ins a subfolder in your site, like `www.mysite.com/myshop/` and not on root. You need to put the **Shop** and not only the root site, if not on root.
+On Pixelvip side, open the file `paymentApis.yml`, locate the `Consumer Key` and `Consumer Secret` options and paste the vaules.
+The option `shopurl` is your E-Commerce adress. Pay attention, where in some cases the E-Shop is in a subfolder in your site, like `www.mysite.com/myshop/` and not on root. You should include the **Shop** subfolder and not only the root site, if not on root.
 
 Here's the config example. Its all commented to help setup!
 ```yaml
@@ -72,7 +72,7 @@ Your config shoud be like this:
 ```
 
 ### Variable Product
-if you have products with variables, you need to get that variable IDs:
+If you have products with variables, you need to get that variable IDs:
 ![image](https://github.com/user-attachments/assets/68489c4f-39a5-444d-9b3d-cf774bf2271a)
 
 Your config shoud be like this:
