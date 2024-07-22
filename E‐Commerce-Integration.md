@@ -1,4 +1,8 @@
-Pixelvip integrates to E-Commerces, and no more directly to payment methods and employees.
+Pixelvip integrates to E-Commerces, and no more directly to payment methods and employees.  
+
+The user, in your server, wil use the command `/usarkey` like is with generated keys to activate vips, but instead generated key, the key is the order number, where only the user have access.
+Pixelvip has a system to register used `keys` and a customizable starting date to allow orders only after that date to be valid as usable keys.  
+If you want to change the type of order status, you can change the `ordercompleted` option to your custom status.
 
 ## WooCommerce
 WooCommerce is a famous WordPress E-Commerce platform allowing us to create beautiful and complex E-Shops for free!
