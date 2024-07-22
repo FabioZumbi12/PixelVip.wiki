@@ -5,7 +5,7 @@ WooCommerce is a famous WordPress E-Commerce platform alowing us to create beaut
 
 Pixelvip integrates directly into your WooCommerce instance from you own site or from a shares Wordpress instalation. It comunicated via Get/Posts and its is simple to use and setup.
 
-### Setup WooCommerce
+## Setup WooCommerce
 Follow these instructions in your WooCommerce instance to get the `Consumer Key` and `Consumer Secret`:  
 https://woolentor.com/doc/how-to-find-woocommerce-consumer-key/
 
@@ -18,7 +18,7 @@ In your Wordpress admin panel, go to menu:
 Don't leave this page until you copy the `Consumer Key` and `Consumer Secret`, because this values will be hidden on exit this page.
 You are done on WooCommerce configurations.
 
-### Setup Pixelvip
+## Setup Pixelvip
 On Pixelvip side, opne the file `paymentApis.yml`, locate the `Consumer Key` and `Consumer Secret` options and paste the vaules.
 The option `shopurl` is your E-Commcer adress. Pay attentio where in some cases the E-Shop in ins a subfolder in your site, like `www.mysite.com/myshop/` and not on root. You need to put the **Shop** and not only the root site, if not on root.
 
@@ -40,7 +40,7 @@ apis:
   # except for vip days, where you can sell packages of 15 or more days, then you can set 15 on command.
   commandIds:
     1: 'darvip {p} Vip1 15'
-    1659: 'silk give {p} iron_golem 2'
+    1659: 'silk give {p} iron_golem 1'
     227: 'eco give {p} 10000'
   # How to generate WooCommerce consumer Key and Secret: https://woolentor.com/doc/how-to-find-woocommerce-consumer-key/
   woocommerce:
@@ -56,4 +56,29 @@ apis:
     ignoreOldest: '23/12/2023 00:36:27'
     # Status name for completed orders
     ordercompleted: 'completed'
+```
+
+## Setup Products
+All products in your E-Shop has an ID, without exceptions! You just need to add this ids into `paymentApis.yml` file, on `commandIds` section, with the commands related to your product.
+
+### Simple Product
+In your product list, on hover you can see the ID:  
+![image](https://github.com/user-attachments/assets/dee0251d-2d33-4761-a021-ea7d45ca7f1d)
+
+Your config shoud be like this:
+```
+  commandIds:
+    28264: 'silk give {p} allay1'
+```
+
+### Variable Product
+if you have products with variables, you need to get that variable IDs:
+![image](https://github.com/user-attachments/assets/68489c4f-39a5-444d-9b3d-cf774bf2271a)
+
+Your config shoud be like this:
+```
+  commandIds:
+    567: 'givevip {p} Vip1 15'
+    569: 'givevip {p} Vip1 30'
+    ...
 ```
