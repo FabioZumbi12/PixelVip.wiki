@@ -5,4 +5,5 @@
 * [Bukkit](https://dev.bukkit.org/projects/pixelvip)
 
 ### PlaceholderAPI support! 
-Check the placeholders here: https://www.spigotmc.org/wiki/placeholderapi-plugin-placeholders-page-2/#pixelvip
+Check the placeholders here:  
+https://wiki.placeholderapi.com/users/placeholder-list/#pixelvip
