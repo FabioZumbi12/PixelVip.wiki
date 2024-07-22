@@ -2,7 +2,7 @@
 PixelVip is ready(beta) to work in bungeecoord, to sync all Vip plans between all your Bungee servers.  
 
 ## How to install:
-* Download the [PixelVipBungeeBrige](http://areaz12server.net.br:8080/job/PixelVip/) and put in your BungeeCoord plug-ins folder;
+* Download the [PixelVipBungeeBrige](http://areaz12server.net.br:8081/job/PixelVip/) and put in your BungeeCoord plug-ins folder;
 * Download the latest version of plugin (version 1.0.2+) and on your Spigot servers, go to /plugin/PixelVip and change this options on config.yml: ![](https://proxy.spigotmc.org/ea655124cb1cf32f06a7b09a50af20ef5fa87244?url=http://image.prntscr.com/image/67be9a59063c4419ad1e61804fe5bef9.jpeg)
 * On serverID put the name of your server like you used on BungeeCooord config.yml. You need to give the same ID to do not make the sync loop on every command/syncronization;
 * You need to add the same groups on all servers in your permissions plugin;
