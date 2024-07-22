@@ -10,3 +10,6 @@
 * [Notes](https://github.com/FabioZumbi12/PixelVip/wiki/(2)-BungeeCoord#notes-about-bungeecoord)
 ## [E-Commerce Integration](https://github.com/FabioZumbi12/PixelVip/wiki/E%E2%80%90Commerce-Integration)
 * [WooCommerce](https://github.com/FabioZumbi12/PixelVip/wiki/E%E2%80%90Commerce-Integration#woocommerce)
+* * [Setup WooCommerce](https://github.com/FabioZumbi12/PixelVip/wiki/E%E2%80%90Commerce-Integration#setup-woocommerce)
+* * [Setup PixelVip](https://github.com/FabioZumbi12/PixelVip/wiki/E%E2%80%90Commerce-Integration#setup-pixelvip)
+* * [Setup Products](https://github.com/FabioZumbi12/PixelVip/wiki/E%E2%80%90Commerce-Integration#setup-products)
